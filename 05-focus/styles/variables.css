@@ -1,0 +1,17 @@
+:root {
+  --font: 'IBM Plex Mono', monospace;
+  --page-background: #000028;
+  --background-image: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --heading-color: #ff0070;
+  --decor-text: #000028;
+  --display-color: #db00ff;
+  --display-shadow: #ff0070;
+  --button-hover: rgb(255 0 112 / 40%);
+  --rec-visibility: visible;
+  --edge: 10px;
+  --section-gap: 50px;
+  --gallery-gap: 10px;
+  --display-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+}
