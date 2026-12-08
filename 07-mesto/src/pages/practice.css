@@ -1,0 +1,50 @@
+.profile__image {
+  border: 0;
+  padding: 0;
+  position: relative;
+  background-color: #222;
+  cursor: pointer;
+}
+
+.profile__image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 65%) url('../images/edit-icon.svg') center / 26px no-repeat;
+  opacity: 0;
+}
+
+.profile__image:hover::after,
+.profile__image:focus-visible::after { opacity: 1; }
+
+.card__open-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.card__image { display: block; }
+
+.popup__error {
+  display: block;
+  min-height: 23px;
+  color: #b90000;
+  font-size: 12px;
+  line-height: 15px;
+  visibility: hidden;
+}
+
+.popup__error_visible { visibility: visible; }
+.popup__input_type_error { border-bottom-color: #b90000; }
+.popup__button { margin-top: 16px; }
+.popup__button_disabled,
+.popup__button_disabled:hover {
+  background: #e9e9e9;
+  border: 1px solid #aaa;
+  color: #555;
+  cursor: not-allowed;
+}

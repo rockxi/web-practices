@@ -1,0 +1,14 @@
+{
+  "name": "mesto-validation",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

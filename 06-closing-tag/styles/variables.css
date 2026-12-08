@@ -1,0 +1,20 @@
+:root {
+  --font-main: 'Inter-Variable', Arial, sans-serif;
+  --font-accent: 'PressStart2P-Regular', monospace;
+  --regular-weight: 400;
+  --heading-weight: 700;
+  --paper: #fff;
+  --ink: #000;
+  --button-text: #fff;
+  --button-paper: #fff;
+  --button-sweep: #000;
+  --heart-fill: #f00;
+  --grid-color: #d3d3d3;
+  --fade-start: #e7e7e7;
+  --fade-end: #1a1a1a;
+  --dialog-overlay: rgb(0 0 0 / 75%);
+  --frame-size: clamp(375px, 48.61vw, 700px);
+  --page-pattern: repeating-linear-gradient(to right, var(--grid-color) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, var(--grid-color) 0 2px, transparent 2px 4px),
+    linear-gradient(var(--fade-start) .01%, var(--fade-end));
+}

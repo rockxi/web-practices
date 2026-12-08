@@ -1,0 +1,31 @@
+:root.theme-light { color-scheme: light; }
+
+:root.theme-dark {
+  color-scheme: dark;
+  --paper: #000;
+  --ink: #00cc14;
+  --button-text: #00cc14;
+  --button-paper: #000;
+  --button-sweep: #00cc14;
+  --grid-color: #000;
+  --fade-start: #007f0c;
+  --fade-end: #004306;
+  --regular-weight: 465;
+  --heading-weight: 785;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.theme-light) {
+    color-scheme: dark;
+    --paper: #000;
+    --ink: #00cc14;
+    --button-text: #00cc14;
+    --button-paper: #000;
+    --button-sweep: #00cc14;
+    --grid-color: #000;
+    --fade-start: #007f0c;
+    --fade-end: #004306;
+    --regular-weight: 465;
+    --heading-weight: 785;
+  }
+}
